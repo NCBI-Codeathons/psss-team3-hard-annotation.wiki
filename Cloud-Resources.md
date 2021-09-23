@@ -20,7 +20,7 @@ AWS Research and Education Public Sector webinars:
  
  
  
-##GCP
+## GCP
  
 Limits similar to AWS
  
