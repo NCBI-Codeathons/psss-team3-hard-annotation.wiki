@@ -24,7 +24,7 @@ AWS Research and Education Public Sector webinars:
  
 Limits similar to AWS
  
-See GCP-Codeathon-Resources.pdf
+[GCP-Codeathon-Resources.pdf](https://github.com/NCBI-Codeathons/psss-team3-hard-annotation/tree/main/codeathon-resources)
 
 [https://training.nih-cfde.org/en/latest/Cloud-Platforms/Introduction-to-GCP/](https://training.nih-cfde.org/en/latest/Cloud-Platforms/Introduction-to-GCP/)
 
