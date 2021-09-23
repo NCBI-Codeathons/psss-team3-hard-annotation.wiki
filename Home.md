@@ -2,11 +2,9 @@ We'll maintain logistics and tutorial information here in the wiki. In some case
 
 
 ### Meetings
- Dates:  Sept 27 - Oct 1
-
- Times: 10AM-2PM Pacific,   1PM-5PM Eastern
-
- Zoom (link provided in slack channel)
+ Dates:  Sept 27 - Oct 1</br>
+ Times: 10AM-2PM Pacific,   1PM-5PM Eastern</br>
+ Zoom (link provided in slack channel)</br>
 
 
 ### Pages of interest
