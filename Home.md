@@ -10,6 +10,6 @@ We'll maintain logistics and tutorial information here in the wiki. In some case
 ### Pages of interest
 [Github conventions](Github-conventions)
 
-[Cloud resources]
+[Cloud resources][Cloud-resources]
 
-[Data resources]
+[Data resources][Data-resources]
