@@ -8,6 +8,8 @@ We'll maintain logistics and tutorial information here in the wiki. In some case
 
 
 ### Pages of interest
-Github conventions
-Cloud resources
-Data resources
+[Github conventions](Github-conventions)
+
+[Cloud resources]
+
+[Data resources]
