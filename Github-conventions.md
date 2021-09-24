@@ -6,7 +6,7 @@ Probably everyone on this project has at least passing familiarity with using gi
 General conventions, loosely based on [GitHubFlow](https://guides.github.com/introduction/flow/):
 
 * Please do not edit the main branch directly. 
-    * Create a branch off of main (or off of another branch, if appropriate)
+    * Create a branch, with a descriptive name, off of main (or off of another branch, if appropriate)
     * When you'd like to merge your content back into the main branch, please use a pull request, and let someone else accept it (i.e. don't merge/push directly to main)
 * Push your commits (within their branch) to github regularly. At least at the end of every day; probably a lot more often. 
     * Don't commit executables, large files.
