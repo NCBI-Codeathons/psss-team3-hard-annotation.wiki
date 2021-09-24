@@ -7,6 +7,14 @@ We'll maintain logistics and tutorial information here in the wiki. In some case
  Zoom (link provided in slack channel)<br/>
 
 
+### Team Report 
+During the week, we'll want to document what we've been up to. Our report will be 
+integrated with those from other groups into a manuscript, merging with with the output 
+of an earlier "Emerging Solutions in Petabyte-Scale Sequence Search" workshop. 
+We can all edit the report here:
+[Team-Report](Team-Report)
+
+
 ### Pages of interest
 [Code conventions](Code-conventions) (such as they are)
 
