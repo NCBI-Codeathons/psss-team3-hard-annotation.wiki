@@ -1,3 +1,6 @@
 This should probably be much more complete, but for now, let's agree on at least these things:
 1. Use variable names that mean something. Except for standard counting variables (i,j,k), a variable's name should indicate what it holds. If the variable holds a set of things, it should be plural. 
 2. Do not use tabs. Different IDEs/editors render these with varying numbers of spaces, which can produce confusing indentation when sharing code. Set your editor to convert tabs to 4 spaces.
+3. Run a formatter against your code, we can decide which one based on the language / project. For Python, a good option is [Black](https://pypi.org/project/black/), it is very easy to use and has highly reasonable defaults.
+4. Don't commit commented-out code. If the code should be there, just remove it. We can always use the Git history to recover it if we decide we want it back!
+5. Provide useful comments that explain why your code does what it does (e.g. "offset to the first non-missing nucleotide position because..."). Do not provide comments that that trivially repeat what the code does (e.g. "increment the counter").
