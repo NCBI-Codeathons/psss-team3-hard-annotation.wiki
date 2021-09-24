@@ -6,6 +6,9 @@ Limits:
 * Pricing calculator: https://calculator.aws/#/createCalculator/EC2 	
    * E.g.  m5 and c5 classes  of EC2 are ~.05/hour, so ~60K compute hours
  
+
+Check out the instructions to use [AWS with NextFlow](AWS-with-NextFlow)
+
 Tutorials (maybe we can cull this?):
 * A simple intro provided by UC Davis: [here](https://video.ucdavis.edu/media/Workshop+11A+Making+Use+of+On-Demand+%22Cloud%22+Computers+from+Amazon+Web+Services/1_l9wfn0lj)
 * Basic AWS tutorials: [here](https://aws.amazon.com/getting-started/hands-on/?awsf.getting-started-content-type=content-type%23hands-on&?e=gs2020&p=gsrc&getting-started-all.sort-by=item.additionalFields.sortOrder&getting-started-all.sort-order=asc&awsf.getting-started-category=*all&awsf.getting-started-level=*all)
@@ -27,7 +30,13 @@ aws s3 cp <file> s3://bucket-name
 aws s3 cp s3://bucket-name/<file> ./
 ```
 
+
+
+***
+
 ## GCP
+
+Our group currently has no plans to use GCP, but for completeness:
  
 Limits similar to AWS
  
