@@ -5,6 +5,7 @@ We'll maintain logistics and tutorial information here in the wiki. In some case
  Dates:  Sept 27 - Oct 1<br/>
  Times: 10AM-2PM Pacific,   1PM-5PM Eastern<br/>
  Zoom (link provided in slack channel)<br/>
+ [schedule + information](https://github.com/NCBI-Codeathons/psss-team3-hard-annotation/blob/main/codeathon-resources/psss_codeathon_schedule_and_information_no_zoom.pdf)
 
 
 ### Team Report 
