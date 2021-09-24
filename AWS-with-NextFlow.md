@@ -1,5 +1,5 @@
 One convenient way to set up a workflow to work either locally or on AWS is to use a workflow tool like NextFlow.  Let's do that. To use AWS, we'll create a Role, set up a Compute Environment, and then add to your Job Queue.  
-To explore the development of a NextFlow script, we'll use our [nextflow skeletons](nextflow_skeletons) repo.
+To explore the development of a NextFlow script, we'll use our [nextflow skeletons](https://github.com/TravisWheelerLab/nextflow_skeletons) repo.
 To allow NextFlow to work with AWS we'll make changes to the 'nextflow.config' file and create a new file called 'secrets.sh'. 
 
 
