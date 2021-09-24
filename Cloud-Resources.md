@@ -17,9 +17,16 @@ AWS Research and Education Public Sector webinars:
 * [moving your storage to AWS](https://www.youtube.com/watch?did=ep_card&trk=ep_card&v=6O57a3wsuvs&feature=youtu.be&ab_channel=AWSPublicSector)
 * [Launching an EC2 Instance in an AWS Educate account](https://www.youtube.com/watch?v=B5JvvsTrm-w&list=PLpOPGFYrQ_DsmGilG55JXVcBUBtbilqQM&index=3&ab_channel=AWSPublicSector) (20m)
 * [Serverless Jupyter on AWS](https://www.youtube.com/watch?v=-k53AcgVHTI&ab_channel=AWSPublicSector) (60m)
- 
- 
- 
+
+### Basic Commands
+
+```
+# copy a file to an s3 bucket
+aws s3 cp <file> s3://bucket-name
+# fetch a file from an s3 bucket
+aws s3 cp s3://bucket-name/<file> ./
+```
+
 ## GCP
  
 Limits similar to AWS
