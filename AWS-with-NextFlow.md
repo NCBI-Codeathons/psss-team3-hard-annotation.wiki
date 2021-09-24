@@ -1,12 +1,9 @@
-One convenient way to set up a workflow to work either locally or on AWS is to use a workflow tool like NextFlow.  Let's do that. To use AWS, we'll create a Role, set up a Compute Environment, and then add to your Job Queue.  
-To explore the development of a NextFlow script, we'll use our [nextflow skeletons](https://github.com/TravisWheelerLab/nextflow_skeletons) repo.
-To allow NextFlow to work with AWS we'll make changes to the 'nextflow.config' file and create a new file called 'secrets.sh'. 
+One convenient way to set up a workflow to work either locally or on AWS is to use a workflow tool like NextFlow.  Let's do that. To use AWS, we'll create a Role, set up a Compute Environment, and then add to your Job Queue. To explore the development of a NextFlow script, we'll use our [nextflow skeletons](https://github.com/TravisWheelerLab/nextflow_skeletons) repo.
 
-
-AWS-with-NextFlow
+## AWS stuff
 
 ### Create a Role
-1. Sign on to your codeathon AWS account.
+1. Sign on to your codeathon AWS account. (Use this [link](https://espsss.ncbi.nlm.nih.gov/); see e-mail w/ subject "NCBI Codethon Credentials" [sp])
 2. Click on the 'Services' button in the upper right corner. 
 3. Under 'Security, Identity, & Compliance' click 'IAM'.
 4. From the side menu bar, under 'Access Management', select 'Roles', and then press the 'Create Role' button.
@@ -33,6 +30,9 @@ AWS-with-NextFlow
 1. While still at 'Batch', select 'Job queues' from the side bar, then press 'Create'.
 2. In the 'Job queue configuration' section name you job something like 'nextflow_skeleton'.
 3. In the 'Connected compute environments' section pick the compute environment you just created from the drop down list and then press 'Create'. Your job should now be listed in the queue. 
+
+## NextFlow stuff
+
 
 ### Change nextflow.config
 1) If you have not already done so, clone the [nextflow_skeletons](https://github.com/TravisWheelerLab/nextflow_skeletons) repo to your local computer.
