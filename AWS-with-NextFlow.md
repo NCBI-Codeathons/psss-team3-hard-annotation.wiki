@@ -1,4 +1,12 @@
-We will be using NextFlow so that we can run our programs either on our local machines or on AWS. To use AWS we will need to create a Role, set up a Compute Environment, and then add to your Job Queue.  To allow out NextFlow to work with AWS we need to make changes to the 'nextflow.config' file and create a new file called 'secrets.sh'. The rest of this document will walk you through each of these steps using the [nextflow_skeletons](https://github.com/TravisWheelerLab/nextflow_skeletons) repo.
+One convenient way to set up a workflow to work either locally or on AWS is to use a workflow tool like NextFlow.  Let's do that. To use AWS, we'll create a Role, set up a Compute Environment, and then add to your Job Queue.  
+To explore the development of a NextFlow script, we'll use our [nextflow skeletons] repo.
+
+
+
+To allow NextFlow to work with AWS we'll make changes to the 'nextflow.config' file and create a new file called 'secrets.sh'. 
+
+
+AWS-with-NextFlow
 
 ### Create a Role
 1. Sign on to your codeathon AWS account.
