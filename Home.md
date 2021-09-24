@@ -8,6 +8,8 @@ We'll maintain logistics and tutorial information here in the wiki. In some case
 
 
 ### Pages of interest
+[Code conventions](Code-conventions) (such as they are)
+
 [Github conventions](Github-conventions)
 
 [Cloud resources](Cloud-resources)
