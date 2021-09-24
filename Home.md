@@ -21,6 +21,8 @@ We can all edit the report here:
 
 [Github conventions](Github-conventions)
 
+[Nextflow and Docker](Nextflow-and-Docker-guides)
+
 [Cloud resources](Cloud-resources)
 
 [Data resources](Data-resources)
