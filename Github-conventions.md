@@ -3,7 +3,7 @@ Probably everyone on this project has at least passing familiarity with using gi
 [https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners)
 
 
-General conventions:
+General conventions, loosely based on [GitHubFlow](https://guides.github.com/introduction/flow/):
 
 * Please do not edit the main branch directly. 
     * Create a branch off of main (or off of another branch, if appropriate)
