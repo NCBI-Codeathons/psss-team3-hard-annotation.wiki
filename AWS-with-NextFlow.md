@@ -38,5 +38,6 @@ We will be using NextFlow so that we can run our programs either on our local ma
 ### Create secrets.sh
 1. In the nextflow_skeletons directory create a file called secrets.sh and copy into it the text below. 
 <img src="https://user-images.githubusercontent.com/25143308/134738374-08a74f8b-4ca5-4a9c-aad0-78198522ee32.png" width="300">
+
 2. This list will be updated once we know how to get access keys. 
 
