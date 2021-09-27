@@ -8,11 +8,6 @@ We'll maintain logistics and tutorial information here in the wiki. In some case
  [schedule + information](https://github.com/NCBI-Codeathons/psss-team3-hard-annotation/blob/main/codeathon-resources/psss_codeathon_schedule_and_information_no_zoom.pdf)
 
 
-### Where I'm keeping notes:
-* [Pre](https://hackmd.io/@PSSS-Team3/day0)
-* [Day 1](https://hackmd.io/@PSSS-Team3/day1)
-
-
 ### Team Report 
 During the week, we'll want to document what we've been up to. Our report will be 
 integrated with those from other groups into a manuscript, merging with with the output 
